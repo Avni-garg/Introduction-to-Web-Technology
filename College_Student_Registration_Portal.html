@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Student Registration Portal</title>
+<style>
+body{font-family:Arial,sans-serif;background:#e8f0e8;color:#26352b;margin:0;padding:24px}
+.page{max-width:850px;margin:auto;background:white;border:2px solid #52796f;border-radius:8px;padding:24px}
+h1{text-align:center;color:#2f5d50;margin-bottom:6px}
+.subtitle{text-align:center;color:#52665b}
+.intro{background:#f1f6f1;border-left:4px solid #52796f;padding:12px;margin:18px 0}
+fieldset{border:1px solid #8aa99b;border-radius:6px;padding:16px 20px;margin:18px 0}
+legend{color:#2f5d50;font-weight:bold;padding:0 8px}
+label{display:inline-block;margin:7px 0 5px}
+input[type=text],input[type=email],input[type=password],input[type=tel],input[type=date],select,textarea{width:96%;max-width:460px;padding:9px;border:1px solid #aab7ae;border-radius:4px;font-size:14px;background:#fcfdfc;box-sizing:border-box}
+textarea{resize:vertical}.options{margin:7px 16px 7px 0;display:inline-block}
+table{width:100%;border-collapse:collapse;margin:12px 0 20px}
+th,td{border:1px solid #9caf9f;padding:10px;text-align:left}
+th{background:#dce9df;color:#294b3c}.hint{color:#65756a;font-size:12px}
+.buttons{text-align:center;margin:22px 0 8px}
+input[type=submit],input[type=reset]{border:0;border-radius:4px;padding:10px 22px;margin:5px;font-size:15px;cursor:pointer}
+input[type=submit]{background:#2f5d50;color:white}input[type=reset]{background:#dce3de;color:#26352b}
+footer{text-align:center;color:#65756a;font-size:13px;margin-top:22px}
+@media(max-width:600px){body{padding:10px}.page{padding:15px}}
+</style>
+</head>
+<body>
+<div class="page">
+<h1>College Student Registration Portal</h1>
+<p class="subtitle">Chitkara University, Punjab</p><hr>
+<div class="intro">
+<b>Welcome to the Student Registration Portal</b>
+<p>New students can use this form to submit their personal details, academic information and contact details for college registration. Please complete all required fields carefully.</p>
+<p class="hint">Fields marked as required must be completed before submission.</p>
+</div>
+
+<form action="#" method="post">
+<fieldset>
+<legend>1. Personal Details</legend>
+<label for="fullname">Full Name:</label><br>
+<input type="text" id="fullname" name="fullname" placeholder="Enter your full name" minlength="3" maxlength="40" pattern="[A-Za-z ]{3,40}" title="Enter 3 to 40 letters. Spaces are allowed." required><br>
+
+<label for="email">Email Address:</label><br>
+<input type="email" id="email" name="email" placeholder="example@email.com" maxlength="60" required><br>
+
+<label for="password">Create Password:</label><br>
+<input type="password" id="password" name="password" placeholder="Create a password" minlength="8" maxlength="16" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,16}" title="Password must be 8-16 characters and include uppercase, lowercase and a number." required>
+<p class="hint">Password: 8-16 characters, with uppercase, lowercase and a number.</p>
+
+<label for="phone">Phone Number:</label><br>
+<input type="tel" id="phone" name="phone" placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}" minlength="10" maxlength="10" title="Enter exactly 10 digits." required><br>
+
+<label for="dob">Date of Birth:</label><br>
+<input type="date" id="dob" name="dob" min="1990-01-01" max="2010-12-31" required><br><br>
+
+<b>Gender:</b><br>
+<span class="options"><input type="radio" id="gender1" name="gender" value="Female" required><label for="gender1">Female</label></span>
+<span class="options"><input type="radio" id="gender2" name="gender" value="Male"><label for="gender2">Male</label></span>
+<span class="options"><input type="radio" id="gender3" name="gender" value="Other"><label for="gender3">Other</label></span>
+</fieldset>
+
+<fieldset>
+<legend>2. Academic Information</legend>
+<label for="course">Choose Your Course:</label><br>
+<select id="course" name="course" required>
+<option value="">-- Select a course --</option>
+<option value="CSE">B.E. Computer Science and Engineering</option>
+<option value="IT">B.E. Information Technology</option>
+<option value="ECE">B.E. Electronics and Communication</option>
+<option value="ME">B.E. Mechanical Engineering</option>
+<option value="BBA">Bachelor of Business Administration</option>
+</select><br>
+
+<label for="year">Current Academic Year:</label><br>
+<select id="year" name="year" required>
+<option value="">-- Select academic year --</option>
+<option value="First">First Year</option><option value="Second">Second Year</option>
+<option value="Third">Third Year</option><option value="Fourth">Fourth Year</option>
+</select><br>
+
+<label for="roll">Registration / Roll Number:</label><br>
+<input type="text" id="roll" name="roll" placeholder="Enter your roll number" minlength="5" maxlength="15" pattern="[A-Za-z0-9-]{5,15}" title="Use 5 to 15 letters, numbers or hyphens." required><br>
+
+<label for="admission">Admission Category:</label><br>
+<select id="admission" name="admission" required>
+<option value="">-- Select category --</option><option value="Regular">Regular</option>
+<option value="Lateral">Lateral Entry</option><option value="Transfer">Transfer Admission</option>
+</select><br><br>
+
+<b>Areas of Interest:</b><br>
+<span class="options"><input type="checkbox" id="interest1" name="interest[]" value="Technology"><label for="interest1">Technology</label></span>
+<span class="options"><input type="checkbox" id="interest2" name="interest[]" value="Sports"><label for="interest2">Sports</label></span>
+<span class="options"><input type="checkbox" id="interest3" name="interest[]" value="Arts"><label for="interest3">Arts and Culture</label></span>
+<span class="options"><input type="checkbox" id="interest4" name="interest[]" value="Volunteering"><label for="interest4">Volunteering</label></span>
+</fieldset>
+
+<fieldset>
+<legend>3. Address and Contact Information</legend>
+<label for="address">Permanent Address:</label><br>
+<textarea id="address" name="address" rows="4" cols="40" minlength="10" maxlength="200" placeholder="Enter your complete address" required></textarea><br>
+<label for="city">City:</label><br>
+<input type="text" id="city" name="city" placeholder="Enter your city" minlength="2" maxlength="30" pattern="[A-Za-z ]{2,30}" title="Enter a city name using letters only." required><br>
+<label for="state">State:</label><br>
+<select id="state" name="state" required>
+<option value="">-- Select state --</option><option value="Punjab">Punjab</option>
+<option value="Haryana">Haryana</option><option value="Himachal Pradesh">Himachal Pradesh</option>
+<option value="Delhi">Delhi</option><option value="Other">Other</option>
+</select><br>
+<label for="pincode">Postal Code:</label><br>
+<input type="text" id="pincode" name="pincode" placeholder="Enter 6-digit postal code" pattern="[0-9]{6}" minlength="6" maxlength="6" title="Enter exactly 6 digits." required>
+</fieldset>
+
+<fieldset>
+<legend>4. Parent / Guardian Details</legend>
+<label for="guardian">Parent or Guardian Name:</label><br>
+<input type="text" id="guardian" name="guardian" placeholder="Enter parent or guardian name" minlength="3" maxlength="40" pattern="[A-Za-z ]{3,40}" title="Enter 3 to 40 letters. Spaces are allowed." required><br>
+<label for="guardianphone">Guardian Contact Number:</label><br>
+<input type="tel" id="guardianphone" name="guardianphone" placeholder="Enter 10-digit phone number" pattern="[0-9]{10}" minlength="10" maxlength="10" title="Enter exactly 10 digits." required><br>
+<label for="relationship">Relationship with Student:</label><br>
+<select id="relationship" name="relationship" required>
+<option value="">-- Select relationship --</option><option value="Father">Father</option>
+<option value="Mother">Mother</option><option value="Guardian">Other Guardian</option>
+</select>
+</fieldset>
+
+<h3>Documents Required for Registration</h3>
+<table>
+<tr><th>Document</th><th>Purpose</th><th>Status</th></tr>
+<tr><td>Class 10 Marksheet</td><td>Proof of previous education</td><td>To be submitted</td></tr>
+<tr><td>Class 12 Marksheet</td><td>Academic eligibility</td><td>To be submitted</td></tr>
+<tr><td>Identity Proof</td><td>Student identification</td><td>To be submitted</td></tr>
+</table>
+
+<p><input type="checkbox" id="declaration" name="declaration" value="confirmed" required>
+<label for="declaration">I declare that the information provided in this registration form is correct.</label></p>
+<div class="buttons">
+<input type="submit" value="Submit Registration">
+<input type="reset" value="Clear Form">
+</div>
+</form>
+<footer><hr><p>College Student Registration Portal | Academic Year 2026–27</p><p>Chitkara University, Punjab</p></footer>
+</div>
+</body>
+</html>
