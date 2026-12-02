@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Avni Garg - Resume</title>
+<style>
+  :root{
+    --navy:#2b3a55;
+    --navy-dark:#1f2c42;
+    --text-dark:#222;
+    --text-gray:#555;
+    --line:#cfd6e0;
+    --bg:#f2f2f2;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Segoe UI', Arial, sans-serif;
+    background:var(--bg);
+    padding:30px 10px;
+  }
+  .page{
+    max-width:850px;
+    margin:0 auto;
+    background:#fff;
+    box-shadow:0 4px 20px rgba(0,0,0,0.15);
+  }
+  /* MAIN LAYOUT TABLE */
+  table.layout{
+    width:100%;
+    border-collapse:collapse;
+  }
+  table.layout > tbody > tr > td{
+    vertical-align:top;
+    padding:0;
+  }
+  td.sidebar{
+    width:32%;
+    background:var(--navy);
+    color:#fff;
+    padding:30px 22px;
+  }
+  td.main{
+    width:68%;
+    padding:35px 30px;
+  }
+
+  /* SIDEBAR */
+  .photo-wrap{
+    text-align:center;
+    margin-bottom:25px;
+  }
+  .photo-wrap svg{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:#dfe6ee;
+    border:3px solid #fff;
+  }
+  .side-heading{
+    font-size:14px;
+    letter-spacing:1px;
+    border-bottom:1px solid rgba(255,255,255,0.4);
+    padding-bottom:6px;
+    margin:0 0 12px 0;
+    text-transform:uppercase;
+    font-weight:700;
+  }
+  table.side-block{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:26px;
+    font-size:12.5px;
+  }
+  table.side-block td{
+    padding:4px 0;
+    vertical-align:top;
+    color:#dfe6ee;
+  }
+  table.side-block td.icon{
+    width:22px;
+    color:#9fb1cc;
+  }
+  .edu-year{
+    font-size:12px;
+    color:#9fb1cc;
+    padding-top:10px;
+  }
+  .edu-school{
+    font-weight:700;
+    font-size:13px;
+  }
+  ul.skills{
+    margin:0;
+    padding-left:16px;
+    font-size:12.5px;
+    color:#dfe6ee;
+  }
+  ul.skills li{margin-bottom:5px;}
+
+  /* MAIN CONTENT */
+  h1.name{
+    margin:0;
+    font-size:30px;
+    letter-spacing:1px;
+    color:var(--text-dark);
+  }
+  h1.name span{font-weight:300;}
+  .role{
+    font-size:14px;
+    letter-spacing:2px;
+    color:var(--text-gray);
+    text-transform:uppercase;
+    margin:4px 0 18px 0;
+    border-bottom:3px solid var(--navy);
+    display:inline-block;
+    padding-bottom:8px;
+  }
+  h2.section{
+    font-size:15px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    color:var(--text-dark);
+    border-bottom:1px solid var(--line);
+    padding-bottom:6px;
+    margin:22px 0 10px 0;
+  }
+  p.profile-text{
+    font-size:12.5px;
+    color:var(--text-gray);
+    line-height:1.6;
+    margin:0 0 10px 0;
+  }
+
+  table.job{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:14px;
+  }
+  table.job td{
+    vertical-align:top;
+    padding:0;
+  }
+  .job-title{
+    font-weight:700;
+    font-size:13.5px;
+    color:var(--text-dark);
+  }
+  .job-role{
+    font-size:12.5px;
+    color:var(--text-gray);
+    margin-bottom:4px;
+  }
+  .job-date{
+    font-size:12px;
+    color:var(--text-gray);
+    text-align:right;
+    white-space:nowrap;
+  }
+  ul.job-list{
+    margin:4px 0 0 0;
+    padding-left:16px;
+    font-size:12px;
+    color:var(--text-gray);
+    line-height:1.5;
+  }
+
+  table.reference{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:8px;
+  }
+  table.reference td{
+    width:50%;
+    vertical-align:top;
+    font-size:12px;
+    color:var(--text-gray);
+    padding-right:10px;
+  }
+  .ref-name{
+    font-weight:700;
+    color:var(--text-dark);
+    font-size:13px;
+  }
+
+  @media (max-width:600px){
+    table.layout, table.layout>tbody, table.layout>tbody>tr, table.layout>tbody>tr>td{
+      display:block;
+      width:100% !important;
+    }
+    table.job td.job-date{ text-align:left; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+<table class="layout" cellspacing="0" cellpadding="0">
+  <tr>
+    <!-- ===== SIDEBAR ===== -->
+    <td class="sidebar">
+      <div class="photo-wrap">
+        <img src="pfp.jpeg" alt="My photo" width="180" height="180" style="display:block;margin:auto;clip-path:circle(50%);">
+      </div>
+
+      <div class="side-heading">Contact</div>
+      <table class="side-block" cellspacing="0" cellpadding="0">
+        <tr><td class="icon">&#9742;</td><td>+91 9914103108</td></tr>
+        <tr><td class="icon">&#9993;</td><td>gargavni43@gmail.com</td></tr>
+        <tr><td class="icon">&#128205;</td><td>Chitkara University, Rajpura, Punjab</td></tr>
+        <tr><td class="icon">&#127760;</td><td>www.example.com</td></tr>
+      </table>
+
+      <div class="side-heading">Education</div>
+      <table class="side-block" cellspacing="0" cellpadding="0">
+        <tr><td colspan="2" class="edu-year">2026 - 2030</td></tr>
+        <tr><td colspan="2" class="edu-school">Chitkara University</td></tr>
+        <tr><td colspan="2">BE Computer Science</td></tr>
+        <tr><td colspan="2" class="edu-year">2025 - 2026</td></tr>
+        <tr><td colspan="2" class="edu-school">Paramount Public School</td></tr>
+        <tr><td colspan="2">12th in CBSE</td></tr>
+      </table>
+
+      <div class="side-heading">Skills</div>
+      <ul class="skills">
+        <li>Programming</li>
+        <li>Problem Solving</li>
+        <li>Algorithm Design</li>
+        <li>Database Management</li>
+        <li>Web Development</li>
+        <li>Graphic Design</li>
+        <li>Critical Thinking</li>
+      </ul>
+
+      <div class="side-heading">Languages</div>
+      <ul class="skills">
+        <li>Python (Intermediate)</li>
+        <li>C++ (Basic)</li>
+        <li>PHP (Basics)</li>
+        <li>Java (Intermediate)</li>
+      </ul>
+    </td>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <td class="main">
+      <h1 class="name">AVNI <span>GARG</span></h1>
+      <div class="role">Computer Science Student</div>
+
+      <h2 class="section">Profile</h2>
+      <p class="profile-text">
+        I am a dedicated Computer Science student with a strong foundation in programming and problem-solving. I am passionate about creating innovative solutions and continuously strive to improve my skills.
+      </p>
+
+      <h2 class="section">Projects</h2>
+
+      <table class="job" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><span class="job-title">Student Management System</span></td>
+          <td class="job-date">2026</td>
+        </tr>
+        <tr><td colspan="2" class="job-role">Personal Project - Python, MySQL</td></tr>
+        <tr><td colspan="2">
+          <ul class="job-list">
+            <li>Built a console-based application to manage student records using Python and MySQL.</li>
+            <li>Implemented CRUD operations and basic input validation.</li>
+            <li>Learned database connectivity and structured query handling.</li>
+          </ul>
+        </td></tr>
+      </table>
+
+      <table class="job" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><span class="job-title">Portfolio Website</span></td>
+          <td class="job-date">2026</td>
+        </tr>
+        <tr><td colspan="2" class="job-role">Personal Project - HTML, CSS, JavaScript</td></tr>
+        <tr><td colspan="2">
+          <ul class="job-list">
+            <li>Designed and developed a responsive personal portfolio website from scratch.</li>
+            <li>Used HTML tables and CSS for layout and styling.</li>
+            <li>Deployed the site and shared it publicly.</li>
+          </ul>
+        </td></tr>
+      </table>
+
+      <table class="job" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><span class="job-title">To-Do List Application</span></td>
+          <td class="job-date">2024 - 2025</td>
+        </tr>
+        <tr><td colspan="2" class="job-role">College Assignment - Java</td></tr>
+        <tr><td colspan="2">
+          <ul class="job-list">
+            <li>Developed a command-line to-do list application as part of coursework.</li>
+            <li>Practiced object-oriented programming concepts like classes and inheritance.</li>
+            <li>Used Git for version control and collaboration.</li>
+          </ul>
+        </td></tr>
+      </table>
+
+      <h2 class="section">Reference</h2>
+      <table class="reference" cellspacing="0" cellpadding="0">
+        <tr>
+          <td>
+            <div class="ref-name">Dr. Harish Kumar</div>
+            Chitkara University / Professor, CSE<br>
+            Phone: +91 1234567890<br>
+            Email: harish.kumar@chitkara.edu.in
+          </td>
+        </tr>
+      </table>
+
+</div>
+</body>
+</html>
