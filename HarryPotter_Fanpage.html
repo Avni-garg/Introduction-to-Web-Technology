@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Magical World of Harry Potter</title>
+
+    <style>
+
+        /* GENERAL PAGE STYLING */
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, serif;
+            background-color: #fff0f6;
+            color: #392343;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3 {
+            color: #57265f;
+        }
+
+        section {
+            margin: 30px auto;
+            padding: 25px;
+            max-width: 1000px;
+            background-color: white;
+            border: 2px solid #e8b6d2;
+            border-radius: 15px;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #392343;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            color: #ffd6ed;
+            font-size: 38px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #f8dcec;
+            font-size: 17px;
+        }
+
+        /* NAVIGATION LINKS */
+
+        nav {
+            background-color: #6c3977;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .source-link:link {
+            color: #e88abd;
+        }
+
+        .source-link:visited {
+            color: #c85b9c;
+        }
+
+        .source-link:hover {
+            color: #ffd6ed;
+        }
+
+        .source-link:active {
+            color: white;
+        }
+
+        /* INTRODUCTION */
+
+        .intro {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .intro img {
+            width: 350px;
+            max-width: 100%;
+            height: auto;
+            border: 5px solid #e8b6d2;
+            border-radius: 15px;
+        }
+
+        .intro-text {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .intro-text p {
+            background-color: #f6d5e7;
+            color: #57265f;
+            padding: 18px;
+            border-radius: 10px;
+            text-align: justify;
+        }
+
+        /* BUTTONS */
+
+        .demo-button {
+            display: inline-block;
+            margin: 8px 0;
+            padding: 10px 20px;
+            font-size: 15px;
+            border: none;
+            border-radius: 20px;
+            background-color: #df83b5;
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .demo-button:hover {
+            background-color: #8b0f9e;
+        }
+
+        .demo-button:active {
+            transform: scale(1.08);
+        }
+
+        /* BOOK LIST */
+
+        .book-card {
+            background-color: #fff0f6;
+            border-left: 6px solid #d66ba5;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+
+        .book-card:hover {
+            background-color: #f9dce9;
+        }
+
+        ol {
+            padding-left: 30px;
+        }
+
+        ol li {
+            font-weight: bold;
+        }
+
+        ul {
+            list-style-type: square;
+            padding-left: 25px;
+        }
+
+        ul li {
+            padding: 5px;
+        }
+
+        mark {
+            background-color: #e9a7cc;
+            color: #57265f;
+            padding: 3px;
+            border-radius: 4px;
+        }
+
+        /* INPUT BOXES */
+
+        .focus-box {
+            display: block;
+            width: 90%;
+            max-width: 450px;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 2px solid #d69abb;
+            border-radius: 8px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .focus-box:focus {
+            border-color: #1976d2;
+            background-color: #e3f2fd;
+        }
+
+        .check-box {
+            width: 90%;
+            max-width: 450px;
+            padding: 12px;
+            border: 2px solid #999;
+            border-radius: 8px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .check-box:required {
+            border-left-width: 8px;
+        }
+
+        .check-box:valid {
+            border-color: green;
+        }
+
+        .check-box:invalid {
+            border-color: red;
+        }
+
+        /* CHARACTER TAGS */
+
+        .tags span {
+            display: inline-block;
+            padding: 8px 16px;
+            margin: 6px;
+            border-radius: 20px;
+        }
+
+        .tags span:not(.special) {
+            background-color: #e8dce9;
+            color: #392343;
+        }
+
+        .tags span.special {
+            background-color: #d21778;
+            color: white;
+        }
+
+        /* HOGWARTS HOUSES */
+
+        .house {
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            background-color: #fff0f6;
+        }
+
+        .house input {
+            accent-color: #a32a78;
+        }
+
+        /* BOOK SUMMARIES */
+
+        .summary {
+            background-color: #fff0f6;
+            padding: 18px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 5px solid #b45a91;
+        }
+
+        .summary h3 {
+            margin-top: 0;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #392343;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .intro {
+                flex-direction: column;
+            }
+
+            .intro img {
+                width: 100%;
+            }
+
+            section {
+                margin: 15px;
+                padding: 18px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Welcome to the Wizarding World</h1>
+        <p>✨ Discover the magic of Harry Potter ✨</p>
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a class="source-link" href="#introduction">Introduction</a>
+        <a class="source-link" href="#books">Books</a>
+        <a class="source-link" href="#characters">Characters</a>
+        <a class="source-link" href="#summaries">Summaries</a>
+        <a class="source-link" href="#contact">Contact</a>
+    </nav>
+
+    <!-- INTRODUCTION -->
+
+    <section id="introduction">
+
+        <div class="intro">
+
+            <img
+                src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/6fb2669529289.560d52b555b41.jpg"
+                alt="Harry Potter"
+            >
+
+            <div class="intro-text">
+
+                <h2>About Harry Potter</h2>
+
+                <p>
+                    <b>Harry Potter</b> is a series of seven children's
+                    fantasy novels written by British author
+                    <i>J. K. Rowling</i>. The novels chronicle the lives
+                    of a young wizard, Harry Potter, and his friends,
+                    <strong>Ron Weasley</strong> and
+                    <strong>Hermione Granger</strong>, who are students
+                    at Hogwarts School of Witchcraft and Wizardry.
+
+                    The main story revolves around Harry's conflict
+                    with Lord <b>Voldemort</b>, a dark wizard who wants
+                    to become immortal and conquer the wizarding world.
+                </p>
+
+                <a class="demo-button"
+                   href="https://www.harrypotter.com/"
+                   target="_blank">
+                    Explore the Official Website
+                </a>
+
+                <br><br>
+
+                <a class="source-link"
+                   href="index1.html"
+                   target="_blank">
+                    Visit My Other Page
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BOOKS -->
+
+    <section id="books">
+
+        <h2>📚 Books in the Series</h2>
+
+        <p>Explore all seven books of the magical Harry Potter series.</p>
+
+        <ol style="list-style-type: upper-roman;">
+
+            <li>
+                <div class="book-card">
+                    Harry Potter and the Philosopher's Stone (1997)
+                    <br>
+                    <a class="demo-button" target="_blank"
+                       href="https://www.amazon.in/dp/B0HHMVMFF5">
+                        Buy the Book
+                    </a>
+                </div>
+            </li>
+
+            <li>
+                <div class="book-card">
+                    Harry Potter and the Chamber of Secrets (1998)
+                    <br>
+                    <a class="demo-button" target="_blank"
+                       href="https://www.amazon.in/dp/1408855666">
+                        Buy the Book
+                    </a>
+                </div>
+            </li>
+
+            <li>
+                <div class="book-card">
+                    <mark>Harry Potter and the Prisoner of Azkaban (1999)</mark>
+                    <br>
+                    <a class="demo-button" target="_blank"
+                       href="https://www.amazon.in/dp/1408855674">
+                        Buy the Book
+                    </a>
+                </div>
+            </li>
+
+            <li>
+                <div class="book-card">
+                    Harry Potter and the Goblet of Fire (2000)
+                    <br>
+                    <a class="demo-button" target="_blank"
+                       href="https://www.amazon.in/dp/1408855682">
+                        Buy the Book
+                    </a>
+                </div>
+            </li>
+
+            <li>
+                <div class="book-card">
+                    Harry Potter and the Order of the Phoenix (2003)
+                    <br>
+                    <a class="demo-button" target="_blank"
+                       href="https://www.amazon.in/dp/7020103340">
+                        Buy the Book
+                    </a>
+                </div>
+            </li>
+
+            <li>
+                <div class="book-card">
+                    Harry Potter and the Half-Blood Prince (2005)
+                    <br>
+                    <a class="demo-button" target="_blank"
+                       href="https://www.amazon.in/dp/1408855704">
+                        Buy the Book
+                    </a>
+                </div>
+            </li>
+
+            <li>
+                <div class="book-card">
+                    Harry Potter and the Deathly Hallows (2007)
+                    <br>
+                    <a class="demo-button" target="_blank"
+                       href="https://www.amazon.in/dp/1408855712">
+                        Buy the Book
+                    </a>
+                </div>
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- UNORDERED LIST -->
+
+    <section>
+
+        <h2>All Seven Books at a Glance</h2>
+
+        <ul style="list-style-type: square;">
+            <li>Harry Potter and the Philosopher's Stone (1997)</li>
+            <li>Harry Potter and the Chamber of Secrets (1998)</li>
+            <li><mark>Harry Potter and the Prisoner of Azkaban (1999)</mark></li>
+            <li>Harry Potter and the Goblet of Fire (2000)</li>
+            <li>Harry Potter and the Order of the Phoenix (2003)</li>
+            <li>Harry Potter and the Half-Blood Prince (2005)</li>
+            <li>Harry Potter and the Deathly Hallows (2007)</li>
+        </ul>
+
+    </section>
+
+    <!-- FAVOURITE BOOK -->
+
+    <section>
+
+        <h2>💗 What's Your Favourite Harry Potter Book?</h2>
+
+        <p>Tell us which magical adventure you enjoyed the most!</p>
+
+        <input type="text"
+               class="focus-box"
+               placeholder="Enter your favourite book">
+
+    </section>
+
+    <!-- HOGWARTS HOUSE -->
+
+    <section>
+
+        <h2>🏰 What Hogwarts House Are You In?</h2>
+
+        <p>Choose the house that represents your personality!</p>
+
+        <div class="house">
+            <input type="radio" name="house" id="house1">
+            <label for="house1">❤️ Gryffindor</label>
+        </div>
+
+        <div class="house">
+            <input type="radio" name="house" id="house2">
+            <label for="house2">💛 Hufflepuff</label>
+        </div>
+
+        <div class="house">
+            <input type="radio" name="house" id="house3">
+            <label for="house3">💙 Ravenclaw</label>
+        </div>
+
+        <div class="house">
+            <input type="radio" name="house" id="house4">
+            <label for="house4">💚 Slytherin</label>
+        </div>
+
+    </section>
+
+    <!-- CHARACTERS -->
+
+    <section id="characters">
+
+        <h2>✨ Main Characters</h2>
+
+        <div class="tags">
+            <span>Hermione Granger</span>
+            <span class="special">Harry Potter</span>
+            <span>Ron Weasley</span>
+        </div>
+
+        <h2>My Personal Favorites 💗</h2>
+
+        <div class="tags">
+            <span class="special">George Weasley</span>
+            <span class="special">Fred Weasley</span>
+        </div>
+
+    </section>
+
+    <!-- BOOK SUMMARIES -->
+
+    <section id="summaries">
+
+        <h2>📖 Book Summaries</h2>
+
+        <div class="summary">
+            <h3>Book 1: Philosopher's Stone</h3>
+            <p>
+                Harry discovers on his eleventh birthday that he is
+                the orphaned son of two powerful wizards and possesses
+                magical powers. He becomes a student at Hogwarts,
+                where he meets his closest friends and discovers the
+                truth about his parents' deaths.
+            </p>
+        </div>
+
+        <div class="summary">
+            <h3>Book 2: Chamber of Secrets</h3>
+            <p>
+                Harry returns to Hogwarts for his second year and
+                discovers a mysterious chamber hidden within the
+                school. He works with his friends to uncover its
+                secrets and stop the monster terrorizing students.
+            </p>
+        </div>
+
+        <div class="summary">
+            <h3>Book 3: Prisoner of Azkaban</h3>
+            <p>
+                Harry learns about Sirius Black, a dangerous
+                prisoner who has escaped from Azkaban. As the
+                mystery unfolds, Harry discovers unexpected truths
+                about his past.
+            </p>
+        </div>
+
+        <div class="summary">
+            <h3>Book 4: Goblet of Fire</h3>
+            <p>
+                Harry is unexpectedly selected to compete in the
+                dangerous Triwizard Tournament. He faces several
+                challenges and discovers that a dark threat is
+                returning.
+            </p>
+        </div>
+
+        <div class="summary">
+            <h3>Book 5: Order of the Phoenix</h3>
+            <p>
+                Harry faces increasing threats from Voldemort
+                and his followers. He also becomes involved
+                with a secret organization dedicated to fighting
+                against dark forces.
+            </p>
+        </div>
+
+        <div class="summary">
+            <h3>Book 6: Half-Blood Prince</h3>
+            <p>
+                Harry learns more about Voldemort's past and
+                his quest for immortality. He also discovers
+                a mysterious textbook belonging to the
+                Half-Blood Prince.
+            </p>
+        </div>
+
+        <div class="summary">
+            <h3>Book 7: Deathly Hallows</h3>
+            <p>
+                Harry, Ron and Hermione embark on a dangerous
+                mission to find and destroy Voldemort's
+                Horcruxes. Their journey leads to the final
+                battle at Hogwarts.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- EMAIL -->
+
+    <section id="contact">
+
+        <h2>💌 Stay Connected With the Wizarding World</h2>
+
+        <p>
+            Share your email address to receive updates
+            about the magical world of Harry Potter!
+        </p>
+
+        <form>
+
+            <input type="email"
+                   class="check-box"
+                   placeholder="Enter your email address"
+                   required>
+
+            <br><br>
+
+            <button type="submit" class="demo-button">
+                Subscribe
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>✨ Mischief Managed! ✨</p>
+
+        <p>Created with love for the magical world of Harry Potter.</p>
+
+        <p>© 2026 My Harry Potter Fan Page</p>
+
+    </footer>
+
+</body>
+</html>
